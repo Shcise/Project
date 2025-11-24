@@ -12,7 +12,7 @@ const Navbar = () => {
   //handle logout
   const handleLogout = async () => {
     try {
-      await axios.post("https://chatgpt-clone-server-p2dj.onrender.com/api/v1/auth/logout");
+      await axios.post("http://localhost:3000/");
       localStorage.removeItem("authToken");
       toast.success("Logged out successfully ");
       navigate("/login");
